@@ -21,7 +21,7 @@ For many years I used to be working in data analytics in clinical trials. This p
 ***
 
 - **Просто посмотреть**: откройте [`Product_Analytics_Cookie_Cats.ipynb`](Product_Analytics_Cookie_Cats.ipynb) — GitHub отрендерит код вместе с выводами и графиками. Аккаунт не нужен.
-- **Запустить самому**: нажмите кнопку **Open in Colab** выше. Ноутбук откроется в Google Colab, данные подтянутся автоматически. Далее **Выполнить все **. Нужен Google-аккаунт; Kaggle-аккаунт и токены **не нужны**.
+- **Запустить самому**: нажмите кнопку **Open in Colab** выше. Ноутбук откроется в Google Colab, данные подтянутся автоматически. Далее **Выполнить все**. Нужен Google-аккаунт; Kaggle-аккаунт и токены **не нужны**.
 - Если рендер GitHub подглючил: [nbviewer](https://nbviewer.org/github/id-only/-product_analytics_coockie_cats/blob/main/Product_Analytics_Cookie_Cats.ipynb).
 
 ## Data Source / Данные
