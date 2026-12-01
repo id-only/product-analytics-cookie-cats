@@ -28,7 +28,6 @@ For many years I used to be working in data analytics in clinical trials. This p
 
 [Mobile Games A/B Testing — Cookie Cats](https://www.kaggle.com/datasets/mursideyarkin/mobile-games-ab-testing-cookie-cats), Kaggle.
 
-## Окружение
+## Environment / Окружение
 
 Python 3, pandas, numpy, scipy, statsmodels, matplotlib, seaborn.
-Bootstrap зафиксирован `random_state=42`.
