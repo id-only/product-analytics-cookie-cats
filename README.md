@@ -26,6 +26,10 @@ For many years I used to be working in data analytics in clinical trials. This p
 
 [Mobile Games A/B Testing — Cookie Cats](https://www.kaggle.com/datasets/mursideyarkin/mobile-games-ab-testing-cookie-cats), Kaggle.
 
+A copy of `cookie_cats.csv` is stored in this repository for reproducibility. The data belongs to the original author and is used here for educational purposes.
+
+Копия `cookie_cats.csv` сохранения в репозитории для воспроизводимости. Данные принадлежат автору и используются только в образовательных целях.
+
 ## Environment / Окружение
 
 Python 3, pandas, numpy, scipy, statsmodels, matplotlib, seaborn, lifelines (0.30.3).
