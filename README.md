@@ -15,7 +15,7 @@ For many years I used to be working in data analytics in clinical trials. This p
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/id-only/product-analytics-cookie-cats/blob/main/Product_Analytics_Cookie_Cats.ipynb "Click here to open in Google Colab / Нажите сюда, чтобы открыть в Google Colab.")
 
 - **Open to watch**: open [`Product_Analytics_Cookie_Cats.ipynb`](Product_Analytics_Cookie_Cats.ipynb "Click to open the notebook") — GitHub will render the code with the output. No account needed.
-- **Open to run**: Press **Open in Colab** above. The notebook will be opened in Google Colab, the data will be loaded automatically. Then press **Run all**. Google account is needed. **Nor Kaggle account neither tokens are needed.**
+- **Open to run**: Press **Open in Colab** above. The notebook will be opened in Google Colab, the data will be loaded automatically. Then press **Run all**. Google account is needed. **Neither Kaggle account nor tokens are needed.**
 
 ***
 
